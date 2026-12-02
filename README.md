@@ -1,19 +1,24 @@
-# Astral Nova Design `1.0.0`
+# Astral Nova Design
 
-Méta-package Composer : point d’entrée unique pour la stack UI **Nova Design**.
+[![PHP](https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white)](https://www.php.net)
+[![Version](https://img.shields.io/badge/version-1.2.0-blue)](./CHANGELOG.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![Tests](https://img.shields.io/badge/tests-n%2Fa%20metapackage-lightgrey)](./composer.json)
 
-Il ne contient pas de code. Il `require` les trois artefacts alignés en `^1.0` :
+Méta-package Composer : point d’entrée unique pour la stack UI **Nova Design** (baseline **Premium 1.5**).
 
-| Package | Rôle |
-|---------|------|
-| `astral-php/astral-nova-css` | Design system CSS / JS (`@astral-php/nova-css`) |
-| `astral-php/astral-nova-icons` | Sprite SVG + tailles |
-| `astral-php/astral-template-nova` | Layouts et partials PHP |
+Il ne contient pas de code. Il `require` les trois artefacts alignés :
+
+| Package | Contrainte | Rôle |
+|---------|------------|------|
+| `astral-php/astral-nova-css` | **`^1.5`** | Design system CSS / JS (`@astral-php/nova-css`) |
+| `astral-php/astral-nova-icons` | `^1.0` | Sprite SVG + tailles |
+| `astral-php/astral-template-nova` | **`^1.2`** | Layouts et partials PHP (Premium 1.5) |
 
 ## Installation (apps)
 
 ```bash
-composer require astral-php/astral-nova-design:^1.1
+composer require astral-php/astral-nova-design:^1.2
 ```
 
 Puis publier les builds vers le webroot, typiquement :
@@ -23,7 +28,9 @@ public/assets/nova/   ← nova.css, JS, icons…
 public/assets/app/    ← branding et CSS locaux
 ```
 
-Voir le bac de référence `astral-starter-nova`.
+Référence app : `astral-starter` (`composer nova:publish`).
+
+Contrats CSS : `astral-nova-css` → `docs/v1.5/FREEZE.md` · `NAMING.md` · `THEME-CREATE.md`.
 
 ## Développement local (path)
 
@@ -38,9 +45,10 @@ Voir le bac de référence `astral-starter-nova`.
 
 ## Hors périmètre
 
-- Fusion du code des 3 packages (rejétée) — artefacts séparés maintenus.
-- `astral-php/astral-template` (Tailwind) — lignée distincte, freeze / deprecate.
+- Fusion du code des 3 packages — artefacts séparés maintenus.
+- `astral-php/astral-template` (Tailwind) — lignée distincte.
+- Motion / Vite v1.6 — bac infos, pas encore dans ce meta.
 
-## Publication
+## Licence
 
-Tags / Packagist : uniquement après go explicite (gate BOM + playbook `release-tag`).
+MIT. Voir [LICENSE](LICENSE).
