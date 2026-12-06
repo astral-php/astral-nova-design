@@ -1,24 +1,24 @@
 # Astral Nova Design
 
 [![PHP](https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white)](https://www.php.net)
-[![Version](https://img.shields.io/badge/version-1.2.0-blue)](./CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.3.0-blue)](./CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Tests](https://img.shields.io/badge/tests-n%2Fa%20metapackage-lightgrey)](./composer.json)
 
-Méta-package Composer : point d’entrée unique pour la stack UI **Nova Design** (baseline **Premium 1.5**).
+Méta-package Composer : point d’entrée unique pour la stack UI **Nova Design** (baseline **Nova CSS 1.6**).
 
 Il ne contient pas de code. Il `require` les trois artefacts alignés :
 
 | Package | Contrainte | Rôle |
 |---------|------------|------|
-| `astral-php/astral-nova-css` | **`^1.5`** | Design system CSS / JS (`@astral-php/nova-css`) |
+| `astral-php/astral-nova-css` | **`^1.6`** | Design system CSS / JS + motion opt-in |
 | `astral-php/astral-nova-icons` | `^1.0` | Sprite SVG + tailles |
-| `astral-php/astral-template-nova` | **`^1.2`** | Layouts et partials PHP (Premium 1.5) |
+| `astral-php/astral-template-nova` | **`^1.3`** | Layouts et partials PHP |
 
 ## Installation (apps)
 
 ```bash
-composer require astral-php/astral-nova-design:^1.2
+composer require astral-php/astral-nova-design:^1.3
 ```
 
 Puis publier les builds vers le webroot, typiquement :
@@ -30,7 +30,7 @@ public/assets/app/    ← branding et CSS locaux
 
 Référence app : `astral-starter` (`composer nova:publish`).
 
-Contrats CSS : `astral-nova-css` → `docs/v1.5/FREEZE.md` · `NAMING.md` · `THEME-CREATE.md`.
+Contrats CSS : `astral-nova-css` → `docs/v1.6/` (motion / direction) · `docs/v1.5/FREEZE.md` · `NAMING.md`.
 
 ## Développement local (path)
 

@@ -1,5 +1,13 @@
 # Changelog — astral-nova-design
 
+## 1.3.0 — 2026-12-06
+
+- Alignement **Nova CSS 1.6** :
+  - `astral-nova-css` **`^1.6`**
+  - `astral-template-nova` **`^1.3`**
+  - `astral-nova-icons` `^1.0` (inchangé)
+- Motion / direction disponibles via le CSS ; Vite DX = package séparé `astral-vite-nova` 1.0.
+
 ## 1.2.0 — 2026-12-02
 
 - Alignement baseline **Premium 1.5** :
