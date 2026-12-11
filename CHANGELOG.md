@@ -1,5 +1,10 @@
 # Changelog — astral-nova-design
 
+## 1.4.0 — 2026-12-11
+
+- Alignement **Nova CSS 1.7.0** (univers métier ×3 + palettes mineral / cobalt-steel / ocean).
+- Contraintes : css **`^1.7`** · template `^1.3` · icons `^1.0`.
+
 ## 1.3.2 — 2026-12-11
 
 - Alignement **Nova CSS 1.6.2** (cascade a11y A06–A15).
