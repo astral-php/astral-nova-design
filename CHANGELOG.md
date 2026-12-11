@@ -1,5 +1,10 @@
 # Changelog — astral-nova-design
 
+## 1.3.1 — 2026-12-11
+
+- Alignement **Nova CSS 1.6.1** (audit P0 : lifecycle Motion, custom-media expand, gates lint/access).
+- Contraintes inchangées : css `^1.6` · template `^1.3` · icons `^1.0`.
+
 ## 1.3.0 — 2026-12-06
 
 - Alignement **Nova CSS 1.6** :
