@@ -1,7 +1,7 @@
 # Astral Nova Design
 
 [![PHP](https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white)](https://www.php.net)
-[![Version](https://img.shields.io/badge/version-1.3.1-blue)](./CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.3.2-blue)](./CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Tests](https://img.shields.io/badge/tests-n%2Fa%20metapackage-lightgrey)](./composer.json)
 
