@@ -1,24 +1,24 @@
 # Astral Nova Design
 
 [![PHP](https://img.shields.io/badge/PHP-8.3%2B-777BB4?logo=php&logoColor=white)](https://www.php.net)
-[![Version](https://img.shields.io/badge/version-1.4.0-blue)](./CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.5.0-blue)](./CHANGELOG.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Tests](https://img.shields.io/badge/tests-n%2Fa%20metapackage-lightgrey)](./composer.json)
 
-Méta-package Composer : point d’entrée unique pour la stack UI **Nova Design** (baseline **Nova CSS 1.7**).
+Méta-package Composer : point d’entrée unique pour la stack UI **Nova Design** (baseline **Nova CSS 1.8**).
 
 Il ne contient pas de code. Il `require` les trois artefacts alignés :
 
 | Package | Contrainte | Rôle |
 |---------|------------|------|
-| `astral-php/astral-nova-css` | **`^1.7`** | Design system CSS / JS + univers métier + motion opt-in |
+| `astral-php/astral-nova-css` | **`^1.8`** | Design system CSS / JS + Apple / Fluent 2 / Material 3 + motion opt-in |
 | `astral-php/astral-nova-icons` | `^1.0` | Sprite SVG + tailles |
 | `astral-php/astral-template-nova` | **`^1.3`** | Layouts et partials PHP |
 
 ## Installation (apps)
 
 ```bash
-composer require astral-php/astral-nova-design:^1.4
+composer require astral-php/astral-nova-design:^1.5
 ```
 
 Puis publier les builds vers le webroot, typiquement :

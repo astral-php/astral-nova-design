@@ -1,5 +1,10 @@
 # Changelog — astral-nova-design
 
+## 1.5.0 — 2026-12-11
+
+- Alignement **Nova CSS 1.8.0** (Apple Design · Fluent 2 · Material 3).
+- Contraintes : css **`^1.8`** · template `^1.3` · icons `^1.0`.
+
 ## 1.4.0 — 2026-12-11
 
 - Alignement **Nova CSS 1.7.0** (univers métier ×3 + palettes mineral / cobalt-steel / ocean).
